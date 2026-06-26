@@ -1,0 +1,34 @@
+{
+  "tradingAccounts": {
+    "RCG":{
+      "server": "RCGMarkets-Real",
+      "login": "477711",
+      "password": "X@vi3R//obo1"
+    },
+    "exness":{
+      "server": "Exness-MT5Real21",
+      "login": "161418219",
+      "password": "X@vi3R//obo1"
+    },
+    "XM1":{
+      "server": "XMGlobal-MT5 6",
+      "login": "309588724",
+      "password": "X@vi3R//obo1"
+    },
+    "XM2":{
+      "server": "XMGlobal-MT5 11",
+      "login": "352185104",
+      "password": "X@vi3R//obo1"
+    },
+    "XM3":{
+      "server": "XMGlobal-MT5 6",
+      "login": "309699773",
+      "password": "X@vi3R//obo1"
+    },
+    "deriv":{
+      "server": "DerivSVG-Server-02",
+      "login": "101623953",
+      "password": "X@vi3R//obo1"
+    }
+  }
+}

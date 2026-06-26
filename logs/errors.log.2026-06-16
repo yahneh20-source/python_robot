@@ -1,0 +1,8 @@
+2026-06-16 12:18:40,675 - errors - ERROR - Profit close failed: Execution.trail_stops() missing 1 required positional argument: 'volatility'
+2026-06-16 12:18:43,142 - errors - ERROR - Profit close failed: Execution.trail_stops() missing 1 required positional argument: 'volatility'
+2026-06-16 12:18:45,658 - errors - ERROR - Profit close failed: Execution.trail_stops() missing 1 required positional argument: 'volatility'
+2026-06-16 12:18:48,257 - errors - ERROR - Profit close failed: Execution.trail_stops() missing 1 required positional argument: 'volatility'
+2026-06-16 12:18:50,628 - errors - ERROR - Profit close failed: Execution.trail_stops() missing 1 required positional argument: 'volatility'
+2026-06-16 12:19:35,534 - errors - ERROR - Profit close failed: name 'logs' is not defined
+2026-06-16 12:19:37,879 - errors - ERROR - Profit close failed: name 'logs' is not defined
+2026-06-16 12:19:40,244 - errors - ERROR - Profit close failed: name 'logs' is not defined
