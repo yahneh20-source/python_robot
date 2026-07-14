@@ -1,0 +1,383 @@
+time,currency,event,impact,actual,forecast,previous
+03:00 AM,indonesia,Foreign Exchange Reserves,High,$145.6B,$ 145B,$144.9B
+,japan,30-Year JGB Auction,High,3.993%,,3.860%
+,japan,Coincident Index Prel,High,118.5,118.4,118.1
+,japan,Leading Economic Index Prel,High,116.8,116.3,116.1
+,singapore,MAS 12-Week Bill Auction,High,1.47%,,1.42%
+,singapore,MAS 4-Week Bill Auction,High,1.4%,,1.4%
+,germany,Industrial Production MoM,High,0.9%,0.2%,0.2%
+,south africa,Foreign Exchange Reserves,High,$74.11B,$76.4B,$76.58B
+,united kingdom,Lloyds House Price Index MoM,High,0.2%,-0.1%,-0.2%
+,united kingdom,Lloyds House Price Index YoY,High,0.6%,0.3%,0.5%
+,france,Balance of Trade,High,€-6.9B,€-6.3B,€-5.4B
+,france,Exports,High,€53.6B,€55.1B,€54.7B
+,france,Imports,High,€60.5B,€61.4B,€60.1B
+,china,Foreign Exchange Reserves,High,$3.416T,$3.42T,$3.442T
+,spain,12-Month Letras Auction,High,2.500%,,2.543%
+,spain,6-Month Letras Auction,High,2.385%,,2.376%
+,singapore,Foreign Exchange Reserves,High,S$551.3B,S$ 546B,S$548.6B
+,united kingdom,BBA Mortgage Rate,High,6.6%,6.6%,6.6%
+,united kingdom,BoE Financial Stability Report,High,,,
+,united states,LMI Logistics Managers Index,High,71.1,,69.5
+,mexico,Auto Exports YoY,High,-9.20%,,1.7%
+,mexico,Auto Production YoY,High,-1.89%,-7.0%,-3.7%
+,united states,ADP Employment Change Weekly,High,21.0K,,24.25K
+,canada,Balance of Trade,High,C$4.24B,C$2.0B,C$3.41B
+,canada,Exports,High,C$77.1B,C$74.0B,C$76.4B
+,canada,Imports,High,C$72.86B,C$72.0B,C$73B
+,united states,Balance of Trade,High,$-77.6B,$-80.0B,$-54.6B
+,united states,Exports,High,$317.7B,$314.0B,$328.2B
+,united states,Imports,High,$395.3B,$394.0B,$382.8B
+,united states,Redbook YoY,High,11.5%,,10.5%
+,russia,Foreign Exchange Reserves,High,$720.4B,$ 748B,$747.4B
+,brazil,Car Production MoM,High,-3%,,6.3%
+,brazil,New Car Registrations MoM,High,-0.8%,,10.6%
+,canada,Ivey PMI s.a,High,56.2,58.7,58.2
+,united states,RCM/TIPP Economic Optimism Index,High,45.5,43,42.5
+,world,Global Supply Chain Pressure Index,High,1.25,,1.81
+,turkey,Treasury Cash Balance,High,TRY50.759B,TRY -400B,TRY-252.278B
+,united states,Consumer Inflation Expectations,High,3.7%,3.2%,3.5%
+,united states,52-Week Bill Auction,High,3.860%,,3.750%
+,united states,3-Year Note Auction,High,4.179%,,4.192%
+,united states,API Crude Oil Stock Change,High,,,-6.072M
+,south korea,Current Account,High,,$33.0B,$28.29B
+,japan,Current Account,High,,¥4107.0B,¥3907B
+,japan,Bank Lending YoY,High,,5.7%,5.7%
+,australia,RBA Hunter Speech,High,,,
+,australia,Building Permits MoM Final,High,,-1.1%,-0.2%
+,australia,Building Permits YoY Final,High,,5.3%,10.9%
+,australia,Private House Approvals MoM Final,High,,2.8%,-0.4%
+,indonesia,Consumer Confidence,High,,125,120.9
+,japan,6-Month Bill Auction,High,,,0.9821%
+,japan,Eco Watchers Survey Current,High,,45.3,43.6
+,japan,Eco Watchers Survey Outlook,High,,42,40.7
+,france,Current Account,High,,€-1.8B,€-0.2B
+,south africa,Leading Business Cycle Indicator MoM,High,,0.5%,-1.8%
+,germany,10-Year Bund Auction,High,,,3.06%
+,united states,MBA 30-Year Mortgage Rate,High,,,6.57%
+,united states,MBA Mortgage Applications,High,,,0%
+,united states,MBA Mortgage Market Index,High,,,272.2
+,united states,MBA Mortgage Refinance Index,High,,,828.7
+,united states,MBA Purchase Index,High,,,170.6
+,brazil,Retail Sales MoM,High,,0.9%,-1.5%
+,brazil,Retail Sales YoY,High,,2.2%,1%
+,united states,Used Car Prices MoM,High,,,0.3%
+,united states,Used Car Prices YoY,High,,,3.6%
+,united states,Wholesale Inventories MoM,High,,0.3%,0.6%
+,united states,EIA Crude Oil Stocks Change,High,,,-3.775M
+,united states,EIA Gasoline Stocks Change,High,,,-2.333M
+,united states,EIA Crude Oil Imports Change,High,,,0.37M
+,united states,EIA Cushing Crude Oil Stocks Change,High,,,0.709M
+,united states,EIA Distillate Fuel Production Change,High,,,-0.042M
+,united states,EIA Distillate Stocks Change,High,,,2.483M
+,united states,EIA Gasoline Production Change,High,,,0.481M
+,united states,EIA Heating Oil Stocks Change,High,,,-0.31M
+,united states,EIA Refinery Crude Runs Change,High,,,0.085M
+,united states,17-Week Bill Auction,High,,,3.795%
+,canada,2-Year Bond Auction,High,,,2.772%
+,united states,10-Year Note Auction,High,,,4.538%
+,united states,FOMC Minutes,High,,,
+,argentina,Industrial Production YoY,High,,-1.5%,-2.8%
+,united states,Consumer Credit Change,High,,$19.0B,$20.73B
+,united kingdom,RICS House Price Balance,High,,-22.0%,-34%
+,japan,Foreign Bond Investment,High,,,¥-280.1B
+,japan,Stock Investment by Foreigners,High,,,¥-1816.5B
+,france,Foreign Exchange Reserves,High,,€381.1B,€381.300B
+,mexico,Foreign Exchange Reserves,High,,$ 254.0B,$256.6B
+,china,Inflation Rate YoY,High,,1.3%,1.2%
+,china,Inflation Rate MoM,High,,0.0%,-0.1%
+,china,PPI YoY,High,,3.5%,3.9%
+,indonesia,Retail Sales YoY,High,,2.0%,-3.7%
+,japan,5-Year JGB Auction,High,,,1.905%
+,germany,Balance of Trade,High,,€16.0B,€14.5B
+,germany,Exports MoM,High,,,0.9%
+,germany,Imports MoM,High,,,1.2%
+,japan,Machine Tool Orders YoY,High,,38.0%,37.4%
+,saudi arabia,Industrial Production YoY,High,,-16.0%,-19.1%
+,italy,12-Month BOT Auction,High,,,2.695%
+,south africa,Manufacturing Production MoM,High,,1.3%,-2.7%
+,south africa,Manufacturing Production YoY,High,,-1.7%,-2.9%
+,euro area,ECB Monetary Policy Meeting Accounts,High,,,
+,turkey,Foreign Exchange Reserves,High,,,$54.25B
+,mexico,Inflation Rate MoM,High,,-0.1%,-0.21%
+,mexico,Inflation Rate YoY,High,,3.5%,3.94%
+,mexico,Core Inflation Rate MoM,High,,0.2%,0.22%
+,mexico,Core Inflation Rate YoY,High,,4.1%,4.19%
+,mexico,PPI MoM,High,,-0.1%,0.46%
+,mexico,PPI YoY,High,,2.7%,2.98%
+,united states,Initial Jobless Claims,High,,220.0K,215K
+,united states,Continuing Jobless Claims,High,,1818.0K,1814K
+,united states,Jobless Claims 4-week Average,High,,220.0K,222K
+,united states,Fed Williams Speech,High,,,
+,united states,Existing Home Sales,High,,4.2M,4.17M
+,united states,Existing Home Sales MoM,High,,0.7%,3.2%
+,united states,EIA Natural Gas Stocks Change,High,,,87Bcf
+,mexico,Monetary Policy Meeting Minutes,High,,,
+,united states,4-Week Bill Auction,High,,,3.605%
+,united states,8-Week Bill Auction,High,,,3.650%
+,united states,15-Year Mortgage Rate,High,,,5.79%
+,united states,30-Year Mortgage Rate,High,,,6.43%
+,united states,30-Year Bond Auction,High,,,5.020%
+,united states,Fed Logan Speech,High,,,
+,united states,Fed Balance Sheet,High,,$6.725T,$6.725T
+,japan,PPI MoM,High,,0.3%,0.9%
+,japan,PPI YoY,High,,6.5%,6.3%
+,indonesia,Motorbike Sales YoY,High,,,-5.1%
+,south korea,50-Year KTB Auction,High,,,4.250%
+,japan,3-Month Bill Auction,High,,,0.9133%
+,germany,Harmonised Inflation Rate MoM Final,High,,-0.2%,-0.1%
+,germany,Harmonised Inflation Rate YoY Final,High,,2.4%,2.7%
+,germany,Inflation Rate MoM Final,High,,-0.3%,-0.2%
+,germany,Inflation Rate YoY Final,High,,2.3%,2.6%
+,euro area,ECB Vujčić Speech,High,,,
+,france,Harmonised Inflation Rate MoM Final,High,,-0.3%,0.1%
+,france,Harmonised Inflation Rate YoY Final,High,,2.0%,2.8%
+,france,Inflation Rate MoM Final,High,,-0.2%,0.1%
+,france,Inflation Rate YoY Final,High,,1.8%,2.4%
+,turkey,Industrial Production YoY,High,,5.1%,6%
+,turkey,Industrial Production MoM,High,,-1.6%,3.7%
+,italy,Industrial Production MoM,High,,-0.1%,0.5%
+,italy,Industrial Production YoY,High,,1.1%,1.3%
+,india,Bank Loan Growth YoY,High,,,17.7%
+,india,Deposit Growth YoY,High,,,12%
+,india,Foreign Exchange Reserves,High,,$ 715B,$666.93B
+,brazil,Inflation Rate MoM,High,,0.4%,0.58%
+,brazil,Inflation Rate YoY,High,,4.83%,4.72%
+,mexico,Industrial Production MoM,High,,-0.4%,2.1%
+,mexico,Industrial Production YoY,High,,0.0%,2.3%
+,canada,Unemployment Rate,High,,7.00%,6.6%
+,canada,Employment Change,High,,10.0K,88K
+,canada,Full Time Employment Chg,High,,-15K,154K
+,canada,Part Time Employment Chg,High,,25.0K,-66.2K
+,canada,Participation Rate,High,,65.2%,65%
+,canada,Average Hourly Wages YoY,High,,3.1%,3.2%
+,canada,Building Permits MoM,High,,1.0%,-7.6%
+,russia,Inflation Rate MoM,High,,0.5%,0.2%
+,russia,Inflation Rate YoY,High,,5.5%,5.3%
+,united states,Baker Hughes Oil Rig Count,High,,,445
+,united states,Baker Hughes Total Rigs Count,High,,,580
+,indonesia,Car Sales YoY,High,,,14.0%
+,china,Vehicle Sales YoY,High,,,-2.1%
+,south korea,10-Year KTB Auction,High,,,4.115%
+,turkey,Current Account,High,,$-1.3B,$-5.695B
+,turkey,Retail Sales MoM,High,,0.3%,-1.7%
+,turkey,Retail Sales YoY,High,,,11.4%
+,germany,12-Month Bubill Auction,High,,,2.478%
+,india,Inflation Rate YoY,High,,3.8%,3.93%
+,india,Inflation Rate MoM,High,,0.5%,0.75%
+,germany,Current Account,High,,€15.1B,€13.8B
+,france,12-Month BTF Auction,High,,,2.548%
+,france,3-Month BTF Auction,High,,,2.374%
+,france,6-Month BTF Auction,High,,,2.455%
+,russia,Balance of Trade,High,,,$11.43B
+,united states,3-Month Bill Auction,High,,,3.735%
+,united states,6-Month Bill Auction,High,,,3.830%
+,united states,Monthly Budget Statement,High,,$21.0B,$-293B
+,brazil,Business Confidence,High,,,46.7
+,united kingdom,BRC Retail Sales Monitor YoY,High,,1.8%,3.4%
+,germany,6-Month Bubill Auction,High,,,2.331%
+,brazil,BCB Focus Market Readout,High,,,
+,singapore,GDP Growth Rate QoQ Adv,High,,0.3%,1.0%
+,singapore,GDP Growth Rate YoY Adv,High,,3.6%,6%
+,australia,Westpac Consumer Confidence Change,High,,2.5%,-2.9%
+,australia,Westpac Consumer Confidence Index,High,,82.6,80.6
+,australia,NAB Business Confidence,High,,-12,-14
+,china,Balance of Trade,High,,$ 110B,$105.43B
+,china,Exports YoY,High,,,19.4%
+,china,Imports YoY,High,,,27.4%
+,china,Balance of Trade Yuan,High,,,CNY723.98B
+,japan,20-Year JGB Auction,High,,,3.542%
+,japan,Capacity Utilization MoM,High,,,-0.8%
+,japan,Industrial Production MoM Final,High,,0.5%,0.5%
+,japan,Industrial Production YoY Final,High,,-1.7%,2.0%
+,singapore,MAS 12-Week Bill Auction,High,,,
+,singapore,MAS 4-Week Bill Auction,High,,,
+,germany,Wholesale Prices MoM,High,,0.5%,-0.6%
+,germany,Wholesale Prices YoY,High,,6.2%,5.9%
+,india,WPI Food Index YoY,High,,6%,4.49%
+,india,WPI Fuel YoY,High,,25.9%,30.33%
+,india,WPI Inflation YoY,High,,10.5%,9.68%
+,india,WPI Manufacturing YoY,High,,5.5%,7.48%
+,spain,3-Month Letras Auction,High,,,2.239%
+,germany,2-Year Schatz Auction,High,,,2.57%
+,south africa,Gold Production YoY,High,,-1.8%,-0.2%
+,south africa,Mining Production MoM,High,,,3.3%
+,south africa,Mining Production YoY,High,,1.3%,8.2%
+,united states,NFIB Business Optimism Index,High,,96,95.3
+,united states,ADP Employment Change Weekly,High,,,21.0K
+,united states,Core Inflation Rate MoM,High,,0.2%,0.2%
+,united states,Core Inflation Rate YoY,High,,2.9%,2.9%
+,united states,Inflation Rate MoM,High,,0.0%,0.5%
+,united states,Inflation Rate YoY,High,,3.9%,4.2%
+,united states,CPI,High,,335.1,335.12
+,united states,CPI s.a,High,,334,333.979
+,united states,Redbook YoY,High,,,11.5%
+,united states,Fed Chair Warsh Testimony,High,,,
+,united states,Fed Goolsbee Speech,High,,,
+,argentina,Inflation Rate MoM,High,,2.5%,2.1%
+,argentina,Inflation Rate YoY,High,,34.0%,33.6%
+,united states,Net Long-term TIC Flows,High,,,$103.1B
+,united states,Foreign Bond Investment,High,,,$50.5B
+,united states,Overall Net Capital Flows,High,,,$26.1B
+,united states,API Crude Oil Stock Change,High,,,
+,south korea,Export Prices YoY,High,,52.2%,46.9%
+,south korea,Import Prices YoY,High,,23%,24.8%
+,south korea,Unemployment Rate,High,,2.80%,2.8%
+,japan,Machinery Orders MoM,High,,,8.7%
+,japan,Machinery Orders YoY,High,,,15.6%
+,china,New Yuan Loans,High,,CNY 2000B,CNY520B
+,china,M2 Money Supply YoY,High,,8.5%,8.6%
+,china,Outstanding Loan Growth YoY,High,,5.4%,5.5%
+,china,Total Social Financing,High,,CNY 3890B,CNY2030B
+,china,House Price Index YoY,High,,-3.4%,-3.5%
+,china,GDP Growth Rate YoY,High,,4.7%,5%
+,china,Industrial Production YoY,High,,5%,4.5%
+,china,Retail Sales YoY,High,,3.7%,-0.6%
+,china,Fixed Asset Investment (YTD) YoY,High,,0.3%,-4.1%
+,china,GDP Growth Rate QoQ,High,,1%,1.3%
+,china,Industrial Capacity Utilization,High,,74%,73.6%
+,china,Unemployment Rate,High,,5.10%,5.1%
+,japan,Tertiary Industry Index MoM,High,,,1.3%
+,saudi arabia,Inflation Rate MoM,High,,0.2%,0.2%
+,saudi arabia,Inflation Rate YoY,High,,1.8%,1.8%
+,saudi arabia,Wholesale Prices YoY,High,,5.6%,4.6%
+,spain,Core Inflation Rate YoY Final,High,,2.9%,2.9%
+,spain,Harmonised Inflation Rate MoM Final,High,,0.6%,0.1%
+,spain,Harmonised Inflation Rate YoY Final,High,,3.6%,3.6%
+,spain,Inflation Rate MoM Final,High,,0.6%,0.1%
+,spain,Inflation Rate YoY Final,High,,3.2%,3.2%
+,euro area,Industrial Production MoM,High,,0.3%,0.1%
+,euro area,Industrial Production YoY,High,,0.1%,0.3%
+,germany,30-Year Bund Auction,High,,,3.49%
+,india,Unemployment Rate,High,,5.30%,5.5%
+,united states,MBA 30-Year Mortgage Rate,High,,,
+,united states,MBA Mortgage Applications,High,,,
+,united states,MBA Mortgage Market Index,High,,,
+,united states,MBA Mortgage Refinance Index,High,,,
+,united states,MBA Purchase Index,High,,,
+,canada,Capacity Utilization,High,,80.5%,80.6%
+,canada,Manufacturing Sales MoM Final,High,,1.1%,4.2%
+,canada,New Motor Vehicle Sales,High,,175.0K,183.9K
+,canada,Wholesale Sales MoM Final,High,,-0.7%,0.6%
+,united states,PPI MoM,High,,0.5%,1.1%
+,united states,Core PPI MoM,High,,0.1%,0.4%
+,united states,NY Empire State Manufacturing Index,High,,6.2,5.70
+,united states,Core PPI YoY,High,,4.9%,4.9%
+,united states,PPI,High,,158.4,157.659
+,united states,"PPI Ex Food, Energy and Trade MoM",High,,0.3%,0.8%
+,united states,"PPI Ex Food, Energy and Trade YoY",High,,5.0%,5.1%
+,united states,PPI YoY,High,,6.3%,6.5%
+,canada,BoC Interest Rate Decision,High,,2.25%,2.25%
+,canada,BoC Monetary Policy Report,High,,,
+,canada,BoC Press Conference,High,,,
+,united states,EIA Crude Oil Stocks Change,High,,,
+,united states,EIA Gasoline Stocks Change,High,,,
+,united states,EIA Crude Oil Imports Change,High,,,
+,united states,EIA Cushing Crude Oil Stocks Change,High,,,
+,united states,EIA Distillate Fuel Production Change,High,,,
+,united states,EIA Distillate Stocks Change,High,,,
+,united states,EIA Gasoline Production Change,High,,,
+,united states,EIA Heating Oil Stocks Change,High,,,
+,united states,EIA Refinery Crude Runs Change,High,,,
+,united states,17-Week Bill Auction,High,,,
+,united states,Fed Beige Book,High,,,
+,japan,Reuters Tankan Index,High,,,13
+,japan,Foreign Bond Investment,High,,,
+,japan,Stock Investment by Foreigners,High,,,
+,india,Passenger Vehicles Sales YoY,High,,,25.3%
+,china,FDI (YTD) YoY,High,,-9.0%,-8.6%
+,india,Balance of Trade,High,,$ -28B,
+,india,Exports,High,,$ 42B,
+,india,Imports,High,,$ 70B,
+,australia,Consumer Inflation Expectations,High,,,5.5%
+,south korea,Interest Rate Decision,High,,,2.5%
+,japan,52-Week Bill Auction,High,,,1.1583%
+,singapore,6-Month T-Bill Auction,High,,,1.5%
+,united kingdom,GDP MoM,High,,0.1%,-0.1%
+,united kingdom,GDP 3-Month Avg,High,,0.5%,0.7%
+,united kingdom,Goods Trade Balance,High,,£-20.2B,£-26.05B
+,united kingdom,Goods Trade Balance Non-EU,High,,£-9.6B,£-13.05B
+,united kingdom,Industrial Production MoM,High,,0.2%,0%
+,united kingdom,Manufacturing Production MoM,High,,0.2%,0.4%
+,united kingdom,Balance of Trade,High,,£-3.9B,£-8.435B
+,united kingdom,Construction Output YoY,High,,-0.5%,-1%
+,united kingdom,GDP YoY,High,,1.2%,1.2%
+,united kingdom,Industrial Production YoY,High,,-0.1%,-0.2%
+,united kingdom,Manufacturing Production YoY,High,,-0.1%,1%
+,italy,Harmonised Inflation Rate MoM Final,High,,0.1%,0.3%
+,italy,Harmonised Inflation Rate YoY Final,High,,3.1%,3.2%
+,italy,Inflation Rate MoM Final,High,,0.0%,0.4%
+,italy,Inflation Rate YoY Final,High,,3.0%,3.2%
+,turkey,Budget Balance,High,,,TRY-298.2B
+,euro area,Balance of Trade,High,,€6.5B,€-1B
+,italy,Balance of Trade,High,,€5.1B,€4.293B
+,united kingdom,Treasury Gilt 2036 Auction,High,,,4.858%
+,canada,Housing Starts,High,,220.0K,261.4K
+,united states,Retail Sales MoM,High,,0.5%,0.9%
+,united states,Initial Jobless Claims,High,,,
+,united states,Philadelphia Fed Manufacturing Index,High,,11,10.3
+,united states,Retail Sales Control Group MoM,High,,0.3%,0.7%
+,united states,Retail Sales Ex Autos MoM,High,,0.4%,0.8%
+,united states,Continuing Jobless Claims,High,,,
+,united states,Jobless Claims 4-week Average,High,,,
+,united states,NY Fed Services Activity Index,High,,,-10.1
+,united states,Philly Fed Business Conditions,High,,,50.2
+,united states,Philly Fed CAPEX Index,High,,,41.20
+,united states,Philly Fed Employment,High,,,7.9
+,united states,Philly Fed New Orders,High,,,27.3
+,united states,Philly Fed Prices Paid,High,,,53.20
+,united states,Retail Sales Ex Gas/Autos MoM,High,,0.3%,0.5%
+,united states,Retail Sales YoY,High,,6.7%,6.9%
+,united states,Business Inventories MoM,High,,0.1%,0.5%
+,united states,NAHB Housing Market Index,High,,37,35
+,united states,Pending Home Sales MoM,High,,0.4%,3.8%
+,united states,Pending Home Sales YoY,High,,1.3%,4.8%
+,united states,Retail Inventories Ex Autos MoM,High,,0.2%,0.6%
+,united states,EIA Natural Gas Stocks Change,High,,,
+,united states,4-Week Bill Auction,High,,,
+,united states,8-Week Bill Auction,High,,,
+,canada,30-Year Bond Auction,High,,,3.783%
+,united states,15-Year Mortgage Rate,High,,,
+,united states,30-Year Mortgage Rate,High,,,
+,united states,Fed Balance Sheet,High,,,
+,singapore,Balance of Trade,High,,$ 4B,$5.573B
+,singapore,Non-Oil Exports MoM,High,,2.1%,7.7%
+,singapore,Non-Oil Exports YoY,High,,1.5%,38.4%
+,japan,3-Month Bill Auction,High,,,
+,euro area,Current Account,High,,€8.5B,€14.9B
+,italy,Construction Output YoY,High,,2.3%,2.7%
+,italy,Current Account,High,,€2500.0M,€2258M
+,euro area,Core Inflation Rate YoY Final,High,,2.4%,2.6%
+,euro area,CPI Final,High,,103.07,103.13
+,euro area,Inflation Rate MoM Final,High,,-0.1%,0.1%
+,euro area,Inflation Rate YoY Final,High,,2.8%,3.2%
+,brazil,IGP-10 Inflation MoM,High,,,-0.30%
+,canada,CFIB Business Barometer,High,,49.9,49.6
+,india,Foreign Exchange Reserves,High,,,
+,india,M3 Money Supply YoY,High,,,11.9%
+,turkey,Foreign Exchange Reserves,High,,,
+,brazil,IBC-BR Economic Activity,High,,,0.5%
+,canada,Foreign Securities Purchases,High,,,C$46.91B
+,canada,Foreign Securities Purchases by Canadians,High,,,C$-11.36B
+,united states,Building Permits Prel,High,,1.4M,1.41M
+,united states,Housing Starts,High,,1.2M,1.177M
+,united states,Building Permits MoM Prel,High,,-0.7%,-0.9%
+,united states,Export Prices MoM,High,,0.9%,1.3%
+,united states,Housing Starts MoM,High,,.0%,-15.4%
+,united states,Import Prices MoM,High,,0.3%,1.9%
+,united states,Export Prices YoY,High,,11.7%,11.2%
+,united states,Import Prices YoY,High,,7.2%,6.7%
+,united states,Industrial Production MoM,High,,0.4%,0.1%
+,united states,Capacity Utilization,High,,76.3%,76.2%
+,united states,Industrial Production YoY,High,,1.5%,1.7%
+,united states,Manufacturing Production MoM,High,,0.3%,0%
+,united states,Manufacturing Production YoY,High,,1%,1.4%
+,united states,Michigan Consumer Sentiment Prel,High,,50.4,49.5
+,united states,Michigan 5 Year Inflation Expectations Prel,High,,3.1%,3.3%
+,united states,Michigan Consumer Expectations Prel,High,,51,50.7
+,united states,Michigan Current Conditions Prel,High,,48,47.7
+,united states,Michigan Inflation Expectations Prel,High,,4.3%,4.6%
+,united states,Baker Hughes Oil Rig Count,High,,,
+,united states,Baker Hughes Total Rigs Count,High,,,
+,turkey,Auto Production YoY,High,,,-32.8%
+,turkey,Auto Sales YoY,High,,,-22.5%

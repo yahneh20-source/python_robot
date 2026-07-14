@@ -1,0 +1,41 @@
+Log entries loaded: 86195
+Log files scanned: 19
+
+Entries by logger:
+  trades: 58939
+  system: 26922
+  errors: 334
+
+Entries by level:
+  INFO: 85851
+  ERROR: 334
+  WARNING: 10
+
+Daily entry counts:
+  2026-06-16: 8
+  2026-06-18: 325
+  2026-06-27: 1721
+  2026-06-29: 78
+  2026-06-30: 5391
+  2026-07-01: 8373
+  2026-07-02: 9492
+  2026-07-03: 25715
+  2026-07-06: 11222
+  2026-07-07: 23870
+
+Trade signal summary:
+  buy: 24331
+  sell: 971
+  neutral: 786
+  Top symbols:
+    US30Cash: 25624
+    GOLD: 428
+    BTCUSD: 26
+    BarrickGold: 10
+  Average probability: 1.80
+
+Profit check summary:
+  Records: 26096
+  Profit min: -89.80%
+  Profit max: 9423.81%
+  Profit mean: -22.81%

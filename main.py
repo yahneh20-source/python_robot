@@ -12,8 +12,10 @@ from indicators import SignalGenerator,SuperTrend
 import time
 import re
 import sys
+from pathlib import Path
 from dotenv import load_dotenv
 from logs import setup_logging
+from news import collect_high_impact_news, has_high_impact_news_for_date, load_news_events
 
 
 class Execution():
@@ -331,6 +333,18 @@ class Execution():
         elif tf == "30min":
             return tf_30
                      
+    def get_daily_news(self) -> pd.DataFrame:
+        news_path = Path("news") / "high_impact_news.csv"
+        news_df = load_news_events(news_path)
+        if news_df.empty:
+            news_df = collect_high_impact_news(output_path=news_path)
+        return news_df
+
+    def should_skip_trading_for_news(self, news_df: pd.DataFrame) -> bool:
+        if news_df is None or news_df.empty:
+            return False
+        return has_high_impact_news_for_date(news_df, current_date=dt.now().date())
+
     def run(self,broker:str="XM3",symbol:str="US30",_tf:str="15min",bot:int=1):
         """
         Main function that runs the function calls and loop for automation.
@@ -361,6 +375,14 @@ class Execution():
             self.logs['errors'].error(f"This error occured: {e}")
         try:
             self.logs["system"].info("I have started sir.")
+            news_df = self.get_daily_news()
+            if not news_df.empty:
+                self.logs["system"].info(f"Loaded {len(news_df)} high-impact news events")
+                self.logs["system"].info(news_df[["time", "currency", "event", "impact", "date"]].head(5).to_string(index=False))
+
+            if self.should_skip_trading_for_news(news_df):
+                self.logs["system"].warning("High-impact news detected for today. Skipping trading for this day.")
+                return
 
             t_to = dt.now()
             t_from = t_to - timedelta(50)               
@@ -390,12 +412,12 @@ class Execution():
                 pos = self.get_pos(s)
                 lot = lot_size(symbol=s,volatility=vol)
                 
-                # if not check_drawdown(logs=self.logs):
+                # if not check_drawdown(logs=self.logs,max_dd_percent=20):
                 #     # close all trades
                 #     self.close()
-                #     self.logs["system"].warning("Sleeping due to drawdown.....")
-                #     time.sleep(60*tf_minutes)
-                #     continue
+                    # self.logs["system"].warning("Sleeping due to drawdown.....")
+                    # time.sleep(60*30)  # sleep for 30 minutes
+                    # continue
                 
                 self.orders(sig, pos, s, lot,vol, bot, threshold)
                 if pos:   
@@ -413,4 +435,4 @@ class Execution():
 if __name__ == "__main__":
     # https://github.com/yahneh20-source/python_robot.git
     exec = Execution()
-    exec.run(broker="XM3",symbol="GOLD",_tf="1hrs",bot=1)
+    exec.run(broker="XM3",symbol="US30",_tf="1hrs",bot=1)

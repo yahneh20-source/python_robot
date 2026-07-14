@@ -5,6 +5,8 @@ from ta.momentum import RSIIndicator
 from ta.volatility import BollingerBands, AverageTrueRange
 import talib
 
+from co_assets import get_correlated_asset_plan, get_relation_signal
+
 
 def get_expected_entry_price(symbol: str, signal: int):
     """
@@ -603,6 +605,41 @@ class SignalGenerator:
 
         return 0
 
+    def correlated_asset_signal(self, correlated_symbol=None, relation="direct", threshold=0.01, price_column=None):
+        plan = None
+        if correlated_symbol is None:
+            plan = get_correlated_asset_plan(self.symbol)
+            if plan is None:
+                return 0
+            correlated_symbol = plan.get("symbol")
+            relation = plan.get("relation", relation)
+
+        if correlated_symbol is None:
+            return 0
+
+        try:
+            from helpers import get_data
+        except Exception:
+            return 0
+
+        try:
+            correlated_df = get_data(s=correlated_symbol, period=mt5.TIMEFRAME_H1, t_from=self.df.index[0], t_to=self.df.index[-1])
+        except Exception:
+            return 0
+
+        if correlated_df is None or correlated_df.empty:
+            return 0
+
+        signal = get_relation_signal(
+            primary_symbol=self.symbol,
+            primary_df=self.df,
+            correlated_df=correlated_df,
+            relation=relation,
+            threshold=threshold,
+            price_column=price_column,
+        )
+        return signal
+
     def liquidity_sweep_signal(self):
         df = self.df
 
@@ -696,6 +733,7 @@ class SignalGenerator:
             'st':0.8,
             'at':0.6,
             'ms':1.0,
+            'correlation': 0.95,
         }
         signals = {
             "vwap": self.vwap_signal(),
@@ -711,6 +749,7 @@ class SignalGenerator:
             'st': self.get_supertrend_signal(),
             'at':self.get_alpha_trend_signal(),
             'ms':self.get_market_structure_signal(),
+            'correlation': self.correlated_asset_signal(),
         }
         score = 0
         # Step 1: Collect raw signals
